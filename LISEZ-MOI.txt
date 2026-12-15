@@ -1,0 +1,11 @@
+CABINET PRO SANTÉ — FICHIERS DU SITE
+
+Déploiement : téléverser le CONTENU du dossier cabinet-pro-sante-site dans la racine du dépôt GitHub (branche main). Conserver le dossier assets/ et tous les fichiers HTML à la racine. Ne pas déposer uniquement les fichiers HTML.
+
+Avant mise en ligne définitive :
+- compléter mentions-legales.html avec l’adresse et l’identité légale requises de l’entrepreneur ainsi que les coordonnées exactes de l’hébergeur ;
+- vérifier les modalités réelles d’accès, de sécurité et de traitement des données de santé avant de recevoir des documents patients ;
+- tester le formulaire de contact et tous les liens ;
+- connecter le domaine cabinetprosante.fr au service d’hébergement.
+
+Le formulaire actuel ouvre un message prérempli dans le logiciel de messagerie (mailto) ; il ne stocke pas les demandes sur le site.
