@@ -1,11 +1,20 @@
-CABINET PRO SANTÉ — FICHIERS DU SITE
+CABINET PRO SANTE - VERSION DE MISE A JOUR
 
-Déploiement : téléverser le CONTENU du dossier cabinet-pro-sante-site dans la racine du dépôt GitHub (branche main). Conserver le dossier assets/ et tous les fichiers HTML à la racine. Ne pas déposer uniquement les fichiers HTML.
+CONTENU
+- Menu Prestations déroulant au clic, avec liens vers les pages dédiées.
+- Infographie du parcours de facturation IDEL sur l'accueil et la page Facturation IDEL.
+- Pages de prestations, contact, bilan gratuit, FAQ, mentions légales et confidentialité.
+- Styles et scripts dans le dossier assets.
 
-Avant mise en ligne définitive :
-- compléter mentions-legales.html avec l’adresse et l’identité légale requises de l’entrepreneur ainsi que les coordonnées exactes de l’hébergeur ;
-- vérifier les modalités réelles d’accès, de sécurité et de traitement des données de santé avant de recevoir des documents patients ;
-- tester le formulaire de contact et tous les liens ;
-- connecter le domaine cabinetprosante.fr au service d’hébergement.
+DEPLOIEMENT GITHUB / CLOUDFLARE PAGES
+1. Télécharger puis extraire ce ZIP sur votre ordinateur.
+2. Ouvrir le dossier cabinet-pro-sante-site.
+3. Dans GitHub, ouvrir le dépôt cabinet-pro-sante, branche main.
+4. Remplacer les anciens fichiers du site par TOUS les fichiers et dossiers de ce dossier (y compris assets et images).
+5. Vérifier que index.html est à la racine du dépôt, et non dans un sous-dossier cabinet-pro-sante-site.
+6. Valider avec Commit changes. Cloudflare Pages lancera le déploiement automatiquement.
+7. Ouvrir le site publié et tester le menu Prestations sur ordinateur et mobile, les images et le formulaire.
 
-Le formulaire actuel ouvre un message prérempli dans le logiciel de messagerie (mailto) ; il ne stocke pas les demandes sur le site.
+IMPORTANT AVANT PUBLICATION DEFINITIVE
+Les mentions légales et la politique de confidentialité contiennent encore des éléments à compléter / valider. Le formulaire de contact ouvre le logiciel de messagerie du visiteur (mailto) : il ne transmet pas directement le formulaire à un serveur. Ne pas envoyer de données de santé via le formulaire.
+Ne pas connecter le domaine cabinetprosante.fr avant validation de ces points.
